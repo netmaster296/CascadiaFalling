@@ -95,5 +95,5 @@ Unity bundle builder and a Python mission builder) that is not in this repositor
 
 Map data: © OpenStreetMap contributors ([ODbL](https://www.openstreetmap.org/copyright)); ESA WorldCover 2021
 ([CC BY 4.0](https://esa-worldcover.org/)); USGS 3DEP, NRCan CDEM and NOAA elevation via Mapzen Terrarium
-tiles. Map loader: NOCustomMaps by BatongMaster. The mission file and the plugin code are MIT (see LICENSE);
+tiles. Map loader: NOCustomMaps by BatongMaster. The mission file and the plugin code are licensed under `PR-SCL v1.0` (Project Redemption Strong-Copyleft License, Anti-Capture Edition — see `LICENSE`);
 the map data keep their own licences above. Not affiliated with Shockfront Studios.
